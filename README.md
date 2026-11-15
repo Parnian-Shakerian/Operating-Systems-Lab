@@ -31,30 +31,6 @@ The projects are primarily designed for a **Linux/POSIX environment** and use th
 
 The repository does not contain a unified build system. Each exercise is independent and should be compiled or executed separately.
 
-### 1. Running Shell Scripts
-
-For example, to execute the shell arithmetic exercise:
-
-```bash
-bash HWs/7/1a.sh 3 5
-```
-
-### 2. Compiling C Programs
-
-To compile the FCFS scheduling implementation:
-
-```bash
-gcc -std=c99 -Wall -Wextra HWs/12/FCFS.c -o fcfs
-```
-
-Run the compiled program:
-
-```bash
-./fcfs
-```
-
-The program prompts for the number of processes and their service times, then calculates waiting times, turnaround times, and average waiting time.
-
 ### 3. General Instructions
 
 1. Navigate to the desired laboratory directory.
